@@ -1,0 +1,27 @@
+
+.reward-point{
+text-align: center;
+}
+.points-red{
+  background-color: #FF8A8A;
+}
+.points-green{
+  color: #036b03;
+}
+.table-heading-top{
+  padding:2px;
+  text-align: left !important;
+  font-size: 16px;
+}
+.app-title-color{
+  color:dodgerblue;
+  padding:10px
+}
+.center-screen {
+  color: dodgerblue;
+  display: flex;
+  justify-content: center; 
+  text-align: center;
+  align-items: center; 
+  height:100vh  
+}

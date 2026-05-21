@@ -1,0 +1,43 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`CustomerWisePoints Component > should match snapshot 1`] = `
+<div>
+  <p
+    class="MuiTypography-root MuiTypography-body1 table-heading-top css-rizt0-MuiTypography-root"
+  >
+    Customer Reward Points
+  </p>
+  <div
+    data-testid="display-table"
+  >
+    <p>
+      Rows:
+      2
+    </p>
+    <p>
+      Columns:
+      3
+    </p>
+    <p>
+      Loading:
+      false
+    </p>
+    <div>
+      <p>
+        John
+      </p>
+      <p>
+        120
+      </p>
+    </div>
+    <div>
+      <p>
+        Sam
+      </p>
+      <p>
+        50
+      </p>
+    </div>
+  </div>
+</div>
+`;
